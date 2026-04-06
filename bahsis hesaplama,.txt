@@ -1,0 +1,10 @@
+yemek=input("afiyet olsun! ne yediniz?")
+tutar=float(input("ne kadar hesabınız tuttu?"))
+oran=float(input("tutarın yüzde kaçı kadar bahsis vermek istiyorsunuz? "))
+
+bahsis= tutar*oran/100
+toplam_tutar=bahsis+tutar
+print("--------------------------------------")
+print("yediğiniz yemek {} ve tutarı {} \n bahsis tutarınız {} toplam tutar {} ".format(yemek,tutar,bahsis,toplam_tutar))
+print("bizi tercih ettiğiniz için teşekkürler! Yine bekleriz :)")
+print("made by bedrettin malla")
